@@ -1,0 +1,21 @@
+{
+  "name": "week2",
+  "version": "1.0.0",
+  "description": "1. we learnt how to init npm \r 2. how to create ,import and use modules // using esc\r 3. how to import express",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "env": "^0.0.2",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
